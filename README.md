@@ -24,7 +24,7 @@ Pour être prévenu d’une nouvelle version : *Watch* → *Custom* → *Release
 
 ## Signaler un problème
 
-Ouvre un ticket dans l’onglet [Issues](https://github.com/SimaLeSeul/Space_Supply_Beta/issues), ou dis-le à la personne qui t’a envoyé ici. Précise :
+Ouvre un ticket dans l’onglet [Issues](https://github.com/SimaLeSeul/Space_Supply_Beta/issues), ou sur le discord: https://discord.gg/hY6wfKsqpt. Précise :
 
 - ton téléphone et sa version d’Android ;
 - la version du jeu, écrite dans *Paramètres → Applications → Space Supply* ;
