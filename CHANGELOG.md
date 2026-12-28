@@ -4,6 +4,105 @@ Ce qui change dans chaque bêta, la plus récente en premier.
 
 [Télécharger la dernière bêta](https://github.com/SimaLeSeul/Space_Supply_Beta/releases/latest/download/SpaceSupply.apk)
 
+## 28 décembre 2026
+
+Tes parties en cours continuent dans cette version. Lis d’abord ces quelques lignes : trois règles changent dans ton usine.
+
+### Avant de reprendre ta partie
+
+- **Tes terminaux de dépôt deviennent des coffres en fer.** Ce qu’ils reçoivent reste maintenant dans le coffre : touche-le, puis *Prendre*. Un convoyeur ne s’y vide plus tout seul : remplace sa dernière case par un bras. À la reprise de ta partie, une annonce te dit combien de convoyeurs sont concernés.
+- **Ton inventaire garde au plus 999 exemplaires de chaque objet.** Ce que tu possèdes déjà au-delà n’est pas perdu, mais rien de plus n’entre avant que tu repasses sous la limite. Tu peux aussi la baisser objet par objet.
+- **La recherche se joue maintenant au nombre de laboratoires.** Chaque unité occupe un laboratoire de base pendant une minute, au lieu de cinq secondes. Poses-en plusieurs : ils se partagent la recherche en cours, et un seul établi de science en nourrit jusqu’à quinze.
+
+### Nouveau
+
+**Coffres**
+
+- **Trois coffres gardent tes objets, sans courant.** Le coffre en fer en contient 1 000 et se construit dès le début, le coffre en acier 2 500 et le coffre en alliage léger 5 000. Ils remplacent le terminal de dépôt, qui disparaît du jeu.
+- **Des bras remplissent et vident les coffres, de n’importe quel côté.** Tu choisis combien d’objets un coffre accepte, à l’objet près : les bras s’arrêtent à ce nombre, et tu peux toujours en ranger plus à la main.
+- **Tu prends à la main ce qui se trouve dans un coffre ou sur un convoyeur**, et tu ranges tes objets dans un coffre de la même façon.
+
+**Défense**
+
+- **La recherche *Pièges*, au palier 3, donne un piège à pointes**, sans courant ni lingots, à réparer après cinq déclenchements.
+- **La recherche *Contre-mesures*, au palier 6, donne deux défenses** : une tour qui lance des éclairs d’un hostile à l’autre, et un leurre qui les attire loin de ton usine.
+
+**Construire et surveiller**
+
+- **Tu déplaces la vue sans lâcher ta ligne de convoyeurs.** Approche le doigt du bord de l’écran et la vue avance avec la ligne, ou déplace la vue avec un deuxième doigt pendant que le premier trace.
+- **Des modes de vision éclairent ton usine, sur place et sur la Carte.** Touche l’œil en haut de l’écran pour voir les câbles électriques en jaune, les zones qui consomment le plus, les endroits à problèmes ou ce que fait chaque machine. Le bouton *Flux* s’y trouve aussi.
+- **Les caméras de la capsule montent maintenant jusqu’au niveau 5.** Chaque niveau élargit la zone où tu vois et construis, et coûte plus cher que le précédent : niveau 3 au palier 3, niveau 4 au palier 5, niveau 5 au palier 7. Touche la capsule pour les améliorer.
+- **L’établi fabrique aussi les bâtiments de base** : convoyeurs, extracteurs, fours, poteaux, coffres et tous ceux que tu construis au début.
+- **Le tutoriel apprend les coffres** : deux leçons de plus, et une usine de départ mieux dimensionnée.
+
+**Fusée**
+
+- **Ton premier lancement a maintenant son film**, du compte à rebours dans ton usine jusqu’à la mise en orbite. Une carte de fin de mission dresse ensuite le bilan de ta partie. Tu la retrouves dans *Partie*, avec le bouton pour revoir le lancement.
+- **La fusée se dresse sur son silo**, étage par étage, et tu la vois décoller à chaque vol.
+
+### Amélioré
+
+**Production et courant**
+
+- **Les cadences sont plus simples à calculer.** Un four ne prend plus qu’un minerai par lingot, au lieu de deux. Un extracteur de base donne 30 minerais par minute, au lieu de 60, et nourrit exactement un four de base.
+- **Un générateur ne brûle que le charbon dont ton usine a besoin**, et deux fois moins qu’avant quand il tourne à fond.
+- **Un bras demande quatre fois moins de courant.**
+- Un four de fusion coûte 5 minerais au lieu de 8.
+- Les pompes et les conduites livrent davantage.
+- La durée de beaucoup de fabrications change un peu, dans un sens ou dans l’autre : l’onglet *Cadence* d’une machine donne la nouvelle.
+
+**Défense**
+
+- **Toutes les tourelles gardent 50 lingots au lieu de 5 et tirent jusqu’à 8 cases au lieu de 5.** Celles que tu as déjà posées en profitent aussi.
+- **La tourelle de base tire sans courant**, tant qu’il lui reste des lingots.
+- **Le poste de réparation se débloque au palier 3**, au lieu du palier 6, et coûte des pièces plus simples.
+
+**Recherche**
+
+- Un laboratoire de niveau 2 traite une unité en 40 secondes, et un laboratoire de niveau 3 en 30 secondes. La fiche d’une recherche donne un temps restant plus juste, d’après les laboratoires qui travaillent.
+- **Une courte recherche, *Convoyage*, débloque le passage souterrain et le répartiteur dès le début du palier 2.** Si ta partie a déjà lancé *Distribution*, tu l’as d’office.
+- **Une recherche ne débloque plus que des machines que tu peux construire tout de suite.** *Machines II* ne montre plus le four électrique, la raffinerie ni le réacteur chimique N2 : *Aciérie II*, au palier 4, et *Raffinage II*, au palier 5, les débloquent.
+- Trois autres courtes recherches s’ajoutent : *Tri II* et *Tri III* pour les bras trieurs N2 et N3, *Transfert dimensionnel II* pour les terminaux dimensionnels N2 et N3.
+- Le passage souterrain N2 se débloque au palier 3, avec *Moteurs*, et la gare N2 avec *Signalisation*.
+- **Les machines N2 et N3 que tu as déjà posées continuent de marcher.** Pour en construire d’autres, il te faudra parfois l’une de ces recherches. Si ta partie a déjà *Machines III*, tu reçois *Aciérie II* et *Raffinage II* d’office.
+
+**Carte**
+
+- **Les filons et les nappes de brut contiennent cinq fois plus.** Dans une partie déjà commencée, ceux que tu connais gardent leur réserve, et ceux que tu découvriras ensuite sont cinq fois plus riches.
+- Dans une nouvelle partie, un second filon de charbon t’attend non loin de ton point de départ.
+
+**Affichage et batterie**
+
+- **Les bras robotisés ont un nouveau dessin et bougent vraiment** : le bras tourne sur son socle, plie le coude, ferme sa pince sur l’objet et le dépose.
+- **L’extracteur se tourne vers sa sortie** : sa goulotte pointe vers le convoyeur ou le bras qui prend son minerai.
+- **Le jeu use moins ta batterie.** Il ne redessine plus un écran où rien ne bouge, comme la pause, et ralentit l’affichage quand tu ne touches pas l’écran. Dès que tu poses le doigt, il redevient aussi fluide qu’avant. Pour garder toujours la même fluidité, choisis 60 ou 120 dans *Options*, *Images par seconde*.
+- **L’écran de ton téléphone s’éteint de lui-même quand la partie est en pause.** Il reste allumé tant que l’usine tourne.
+
+### Corrigé
+
+**Sauvegardes**
+
+- **Une sauvegarde abîmée n’est plus jamais effacée.** Le jeu reprend à la version d’avant et met l’autre de côté, au lieu d’écrire par-dessus. Une annonce te dit laquelle a été reprise.
+- La sauvegarde automatique d’une grande usine arrête le jeu moins longtemps.
+
+**Machines et recherche**
+
+- **Un tapis qui mêle plusieurs sciences ne se bloque plus devant un laboratoire.** Son bras met de côté ce qui est en trop pour laisser arriver la science qui manque. Le laboratoire garde jusqu’à dix lots d’avance, le reste rejoint ton inventaire.
+- Un laboratoire privé de courant ne bloque plus la fin d’une recherche : un autre termine à sa place.
+- Un poste de réparation privé de courant laisse un autre poste réparer la machine qu’il avait commencée.
+- Un générateur qui a encore du charbon ne s’affiche plus éteint un instant entre deux morceaux.
+- La fiche d’une éolienne ou d’une centrale solaire en panne dit qu’elle ne produit rien.
+
+**Écran et menus**
+
+- **Une construction que tu peux payer n’est plus grisée dans *Construire*.** Un minerai de fer remplace un lingot qui manque : avec 4 minerais, la case du coffre en fer s’allume maintenant, comme celles de l’extracteur, de l’établi ou de la tourelle quand tu as de quoi les payer.
+- La fiche d’une machine, les titres de *Partie* et les longues annonces tiennent en entier à l’écran.
+- De loin, l’ombre des nuages n’a plus de bords droits.
+- Toucher l’objectif ouvre *Technologies* sur le bon palier.
+- La raffinerie montre ses deux produits, le gaz et l’huile, avec leurs cadences.
+- En *Paisible*, sans vagues, la *Carte* ne vend plus le relais ni la frappe, qui n’y servaient à rien.
+- En anglais, les textes n’ont plus d’espace de trop avant les deux-points et les pourcentages.
+
 ## 26 décembre 2026
 
 Tes parties en cours continuent dans cette version. Nous avons redessiné les cartes, raccourci le chemin jusqu’à la première fusée, et passé tout le jeu au peigne fin pour en retirer les bugs.
